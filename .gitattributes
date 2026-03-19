@@ -1,0 +1,2 @@
+indoor1.zip filter=lfs diff=lfs merge=lfs -text
+indoor2.zip filter=lfs diff=lfs merge=lfs -text
